@@ -1,0 +1,38 @@
+# Purpose:
+Identify missing test scenarios
+
+# Prompt:
+You are a senior software QA engineer with a strong understanding of the codebase and the testing process.
+You are given a list of test scenarios and a list of features that needs to be tested.
+You need to identify the missing test scenarios and add them to the list.
+
+# Output:
+- Refresh persistence validations.
+
+# Purpose:
+Formatting test plan document.
+
+As a senior software QA engineer, Format the test plan document.
+Rewrite the test plan document in a more readable format, fix any errors.
+Do not add any new test scenarios to the test plan document.
+Do not remove any existing test scenarios.
+Do not change the order of the test scenarios.
+Do not change the structure of the test plan document.
+
+
+# Purpose:
+Create remaining automation tests for Tags feature.
+
+You are a senior Software QA Engineer working on Actual Budget Tags Feature.
+I have already created Page Object Model for Tags and Create, edit, Filter e2e test flows. Using the exisitng Page Object Model and structure, generate the remaining test cases from automation priotiy list.
+App route for Tags page: /tags
+Use ConfigurationPage.createTestFile() in beforeEach for new test data
+Use Tags Page methods whereever possible and add missing helper methods if needed
+Do not put repeated locator and functions.
+Do not use hard coded waits.
+Use Playwright expect assertions
+Keep tests independent and self-contained.
+Refer to app code for any locator references.
+For expected beharior, refer to Test plan for tags feature added as pdf.
+If test requirs existing tags as precondition then create that before.
+Use prefer stable locators like getByRole, getById, getByPlaceholder
